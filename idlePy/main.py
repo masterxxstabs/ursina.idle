@@ -1,6 +1,5 @@
 from ursina import *
-from Data.dataHandler import read_json_file, read_json_array
-from idlePy.Data.dataHandler import read_json_array
+from idlePy.Data.dataHandler import read_json_file, read_json_array
 
 app = Ursina()
 window.color = color._20
@@ -18,7 +17,7 @@ gold_per_sec = 1 + rebirths
 gold_per_click = 1
 counter = Text(text=f'<gold>Cheese\n<white>--------\n<azure>{gold}', y=.25, z=-1, scale=2, origin=(0, 0), background=True)
 
-file_path = 'Data/idleData.json'
+file_path = 'idlePy/Data/idleData.json'
 
 json_data = read_json_file(file_path)
 
